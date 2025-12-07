@@ -1,0 +1,19 @@
+# Jekyll configuration for GitHub Pages
+title: LLMOps on AWS - KodeKloud
+description: Project-based syllabus for LLMOps on AWS
+
+# Markdown settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
